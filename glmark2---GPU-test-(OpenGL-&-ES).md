@@ -1,5 +1,3 @@
-# glmark2 - GPU test \(OpenGL & ES\)
-
 ## Install glmark2
 
 ```
